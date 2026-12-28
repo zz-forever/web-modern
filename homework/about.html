@@ -1,1 +1,110 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about</title>
+</head>
+<body>
+    <!-- ส่วนหัวเว็บไซต์ -->
+    <header>
+        <h1>My Website</h1>
+        <img src="yoh.jpg" alt="Me" width="200" height="200">
+    </header>
 
+    <!--เนื้อหาหลัก-->
+    <main>
+
+        <!--เกี่ยวกับฉัน-->
+        <section id="aboutme">
+            <h2>เกี่ยวกับฉัน</h2>
+            <p>สวัสดีครับ ผมเป็นนักศึกษาสาขาวิศวกรรมซอฟต์แวร์</p>
+        </section>
+
+        <sectiom id="interested">
+            <h2>ความสนใจ</h2>
+            <p>ผมสนใจในด้านการพัฒนาเว็บไซต์และการเขียนโปรแกรม</p>
+        </sectiom>
+
+        <!--งานอดิเรก-->
+        <section id="hobbies">
+            <h2>งานอดิเรก</h2>
+            <ul>
+                <li>เล่นเกม</li>
+                <li>เขียนโปรแกรม</li>
+                <li>ฟังเพลง</li>
+            </ul>
+        </section>
+
+        <!--ข้อมูลส่วนตัว-->
+        <section>
+            <h2>ข้อมูลส่วนตัว</h2>
+            <table border="0">
+                <tr>
+                    <th colspan="3">ข้อมูลส่วนตัว</th>
+                </tr>
+                <!--ประเภท-->
+                <tr>
+                    <th>ประเภท</th>
+                    <th>หัวข้อ</th>
+                    <th>รายละเอียด</th>
+                </tr>
+                <!--ข้อมูลส่วนตัว-->
+                <tr>
+                    <td rowspan="3">ข้อมูลส่วนตัว</td>
+                    <td>ชื่อ</td>
+                    <td>นาย ณชพล แปงจาย</td>
+                </tr>
+                <tr>
+                    <td>อายุ</td>
+                    <td>18 ปี</td>
+                </tr>
+                <tr>
+                    <td>สาขา</td>
+                    <td>วิศวกรรมซอฟต์แวร์</td>
+                </tr>
+                <!--ข้อมูลติดต่อ-->
+                <tr>
+                    <td rowspan="1">ข้อมูลติดต่อ</td>
+                    <td>อีเมล</td>
+                    <td>nyxcnx@gmail.com</td>
+                </tr>
+            </table>
+        </section>
+
+        <!--ติดต่อฉัน-->
+        <section id="contact">
+            <h2>ฝากข้อความถึงฉัน</h2>
+
+            <form>
+                <label for="name">ชื่อ : </label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">อีเมล : </label>
+                <input type="email" id="email" name="email">
+
+                <label for="message">ข้อความ : </label>
+                <textarea id="message" name="message"></textarea>
+
+                <button type="submit">ส่งข้อความ</button>
+            </form>
+        </section>
+
+
+        <!--Social Media-->
+        <section id="social-media">
+            <h2>Social Media</h2>
+            <ul>
+                <li><a href="https://www.facebook.com/nachapon.pangjai" target="_blank">Facebook</a></li>
+                <li><a href="https://www.instagram.com/_.npxpjzx/" target="_blank">Instagram</a></li>
+            </ul>
+        </section>
+    </main>
+
+
+    <!--ส่วนท้ายเว็บไซต์-->
+    <footer>
+        <p>&copy; 2026 My Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>
